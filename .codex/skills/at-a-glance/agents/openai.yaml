@@ -1,0 +1,6 @@
+interface:
+  display_name: "At a Glance"
+  short_description: "Create clear, visual plans, reviews, and summaries"
+  default_prompt: "Use $at-a-glance to make this document easy to scan and understand."
+policy:
+  allow_implicit_invocation: true
