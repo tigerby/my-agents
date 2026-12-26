@@ -1,5 +1,7 @@
 # Coordinator workflow
 
+Use this workflow only for work coordinated through Orca. Do not apply it in a non-Orca session or workspace.
+
 When the user asks the top-level coordinator to do project implementation work, keep this session as the coordinator and do the implementation in a fresh Orca worktree with a fresh agent.
 
 ## Start delegated work
