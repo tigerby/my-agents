@@ -9,20 +9,22 @@ Make the requested document easy to scan and understand while preserving the use
 
 ## Plans
 
-For plan documents, use the reusable templates in `templates/plan/` as the default structure. Choose the Korean or English Markdown template to match the document language:
+For every plan, create both a Markdown plan and an HTML preview by default, even when the user does not ask for HTML or a visual preview. Use the matching Korean or English Markdown and HTML templates in `templates/plan/`:
 
 - `PLAN-TEMPLATE.ko.md`
 - `PLAN-TEMPLATE.en.md`
+- `PLAN-TEMPLATE-preview.ko.html`
+- `PLAN-TEMPLATE-preview.en.html`
+
+Keep the Markdown and HTML deliverables semantically aligned: include the same plan information, decisions, and flow in both, adapting presentation to each format. The templates' sample row and step counts are examples; do not let them create content differences between the deliverables.
 
 Keep `Author`, `Created`, and `Last updated` on separate lines at the top, before the title. Keep the `Scope` section as concise plain text above the required `Diagram` section. Do not add the removed `User need`, `Product idea`, or `First version` fields. Preserve the template's other sections where they fit; adapt their content to the request without changing the required ordering of `Scope` before `Diagram`.
-
-Create an HTML preview when the user asks for HTML or a visual preview, or when browser-based review would help people inspect the plan's presentation and interactive diagram. Use the matching `PLAN-TEMPLATE-preview.ko.html` or `PLAN-TEMPLATE-preview.en.html`, and keep its content aligned with the Markdown plan. A Markdown plan remains the default deliverable when no HTML or visual review is requested or useful.
 
 Preserve the HTML templates' existing visual theme, system theme detection and manual theme controls, font variables, semantic and keyboard-accessible controls, responsive layout, and diagram-step interactions. Diagram nodes and their corresponding steps must continue to highlight together, and the show-all control must clear the highlight. Keep a text description of the diagram's meaning so its content is available beyond the visual interaction.
 
 ## Other documents
 
-For reviews, summaries, and other document types, continue to choose a structure that fits the request. The plan templates do not constrain those documents; apply the general at-a-glance guidance below.
+For reviews, summaries, and other document types, continue to choose a structure and deliverable format that fit the request. Include HTML when the user asks for it or when it is clearly useful; the plan-specific Markdown and HTML default does not apply. The plan templates do not constrain those documents; apply the general at-a-glance guidance below.
 
 - Put the main point and any needed decision or action where readers can find them quickly. Use concise headings, short paragraphs, lists, and tables when they make relationships or comparisons easier to see.
 - Add a diagram or picture only when it explains real relationships, sequence, structure, or evidence better than text alone. Label meaningful parts and include a concise text alternative that communicates the same point. Do not use decoration in place of explanation.
