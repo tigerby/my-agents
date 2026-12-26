@@ -2,4 +2,4 @@
 
 This repository manages the harness configuration and skills used by agents as code. Changes are reviewed through pull requests and merged into `main`.
 
-The `.codex/` directory contains the global agent instructions and coordinator workflow for Orca sessions. Local `~/.codex/` settings link to these repository files.
+The `.codex/` directory contains global agent instructions, the coordinator workflow, and agent skills. Local `~/.codex/` settings link to the repository files, including skills that need automatic discovery.
